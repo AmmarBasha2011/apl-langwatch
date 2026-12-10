@@ -3,7 +3,7 @@
  "package": "langwatch",
  "version": "1.0.0",
  "title": "مكتبة langwatch للغة APL",
- "description": "مكتبة langwatch للغة APL. كلمات عربية للغة APL تلف حزمة langwatch.",
+ "description": "مراقبة نماذج اللغة عبر LangWatch بأسماء عربية: بروتوكول العميل وأخطاء المصادقة.",
  "entry": "langwatch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
